@@ -62,6 +62,16 @@
     },
     {
       "game": "pc-store-together",
+      "slug": "workshop-jobs",
+      "name": "Tikiz Workshop Jobs",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/45",
+      "image": "images/pc-store-together/workshop-jobs.webp",
+      "summaryEn": "More repair jobs at once, a daily limit if you want one, and customers who collect their finished PC even after closing time.",
+      "summaryDe": "Mehr Reparaturaufträge gleichzeitig, auf Wunsch eine Grenze pro Tag, und Kunden holen fertige PCs auch nach Ladenschluss ab.",
+      "version": "1.4.0.0"
+    },
+    {
+      "game": "pc-store-together",
       "slug": "trolley-bay",
       "name": "Tikiz Trolley Bay",
       "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/44",
