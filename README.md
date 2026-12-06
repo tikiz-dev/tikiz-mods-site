@@ -19,6 +19,7 @@ Eine Liste `games`, in der Reihenfolge, in der die Spiele auf der Seite stehen. 
 | `requires` | nein | Was man braucht, höchstens 60 Zeichen, zum Beispiel `BepInEx 5`. |
 | `summary` | nein | Ein Satz auf Englisch aus Spielersicht, höchstens 200 Zeichen. |
 | `summaryDe` | nein | Derselbe Satz auf Deutsch, höchstens 200 Zeichen. Fehlt er, steht auf der deutschen Seite der englische. |
+| `image` | nein | Titelbild des Spiels, genau `images/<slug>/<name>.webp`, üblich `images/<slug>/steam-header.webp` (Steam-Header 460 × 215). Wird ganz gezeigt, nicht zugeschnitten, mit dem Hinweis „Bild: Steam“. Fehlt es, steht dort das erste Mod-Bild. |
 
 Die Nexus-Spiel-ID steht auf `https://www.nexusmods.com/games/<spiel>` im Quelltext als `gameId=`,
 oder in der Adresszeile, wenn man auf der Profilseite nach dem Spiel filtert.
