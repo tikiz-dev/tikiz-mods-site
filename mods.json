@@ -1,3 +1,203 @@
 {
-  "mods": []
+  "mods": [
+    {
+      "game": "pc-store-together",
+      "slug": "branch-manager",
+      "name": "Tikiz Branch Manager",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/20",
+      "image": "images/pc-store-together/branch-manager.webp",
+      "summaryEn": "An employee to hire: takes in and repairs customer PCs, buys trade-ins, orders parts and stock and always leaves your cash buffer.",
+      "summaryDe": "Eine Filialleitung zum Einstellen: nimmt PCs an und repariert sie, kauft PCs an, bestellt Teile und Ware und lässt deinen Geldpuffer stehen.",
+      "version": "1.4.0.3"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "bench-autopilot",
+      "name": "Tikiz Bench Autopilot",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/18",
+      "image": "images/pc-store-together/bench-autopilot.webp",
+      "summaryEn": "Builds, rebuilds and repairs PCs on your workbench with one key, down to the system install and the stress test.",
+      "summaryDe": "Baut, bereitet auf und repariert PCs an der Werkbank mit einem Tastendruck, bis zu System und Stresstest.",
+      "version": "1.4.0.1"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "tablet",
+      "name": "Tikiz Tablet",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/32",
+      "image": "images/pc-store-together/tablet.webp",
+      "summaryEn": "The shop computer as a tablet in your hands. One key lifts it up wherever you stand, the shop stays visible around it.",
+      "summaryDe": "Der Laden-PC als Tablet in deinen Händen. Eine Taste holt ihn hoch, wo du gerade stehst, der Laden bleibt drumherum sichtbar.",
+      "version": "1.4.0.2"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "stock-manager",
+      "name": "Tikiz Stock Manager",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/19",
+      "image": "images/pc-store-together/stock-manager.webp",
+      "summaryEn": "Best sellers, a reorder list, price help, lost sales and sorting on every ordering page.",
+      "summaryDe": "Verkaufsschlager, Nachbestellen, Preise, verlorene Verkäufe und Sortieren auf allen Bestellseiten.",
+      "version": "1.4.0.2"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "smart-helpers",
+      "name": "Tikiz Smart Helpers",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/31",
+      "image": "images/pc-store-together/smart-helpers.webp",
+      "summaryEn": "Rules for your stock helpers: they fill shelves completely, pack single items into cartons and push the box trolley.",
+      "summaryDe": "Regeln für deine Lagerhelfer: Sie füllen Regale ganz auf, packen Einzelteile in Kartons und schieben den Rollwagen.",
+      "version": "1.4.0.2"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "auto-day",
+      "name": "Tikiz Auto Day",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/22",
+      "image": "images/pc-store-together/auto-day.webp",
+      "summaryEn": "Opens the shop in the morning, ends the day after the last customer and changes the speed of the clock.",
+      "summaryDe": "Öffnet morgens den Laden, beendet den Tag nach dem letzten Kunden und ändert das Tempo der Uhr.",
+      "version": "1.4.0.1"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "trolley-bay",
+      "name": "Tikiz Trolley Bay",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/44",
+      "image": "images/pc-store-together/trolley-bay.webp",
+      "summaryEn": "Two parking slots for the box trolleys. They light up when a trolley touches them, and it glides in when you let go.",
+      "summaryDe": "Zwei Parkbuchten für die Rollwagen. Sie leuchten auf, wenn ein Wagen sie berührt, und er gleitet hinein, wenn du loslässt.",
+      "version": "1.4.0.1"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "rack-signs",
+      "name": "Tikiz Rack Signs",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/26",
+      "image": "images/pc-store-together/rack-signs.webp",
+      "summaryEn": "Your own signs above the PC shelves and sales displays, with text and colour. They also tell the branch manager what goes where.",
+      "summaryDe": "Eigene Schilder über PC-Regalen und Verkaufsregalen, mit Text und Farbe. Sie sagen auch der Filialleitung, was wohin gehört.",
+      "version": "1.4.0.1"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "rack-fix",
+      "name": "Tikiz Rack Fix",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/30",
+      "image": "images/pc-store-together/rack-fix.webp",
+      "summaryEn": "Pick up a storage rack even when every bay is full, and cartons land in the bay you aim at.",
+      "summaryDe": "Lagerregale lassen sich auch voll aufnehmen, und Kartons landen in dem Fach, auf das du zielst.",
+      "version": "1.4.0.2"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "screw-helper",
+      "name": "Tikiz Screw Helper",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/23",
+      "image": "images/pc-store-together/screw-helper.webp",
+      "summaryEn": "Do the first screw and the rest follows. A checklist removes parts and everything in their way.",
+      "summaryDe": "Die erste Schraube machst du, der Rest folgt. Eine Liste baut Teile samt allem aus, was im Weg ist.",
+      "version": "1.4.0.1"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "crate",
+      "name": "Tikiz Crate",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/21",
+      "image": "images/pc-store-together/crate.webp",
+      "summaryEn": "A carry crate for ten different items next to your hotbar. Shelve straight out of it.",
+      "summaryDe": "Eine Tragekiste für zehn verschiedene Artikel neben deiner Leiste. Du räumst direkt daraus ein.",
+      "version": "1.4.0.1"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "quick-sell",
+      "name": "Tikiz Quick Sell",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/25",
+      "image": "images/pc-store-together/quick-sell.webp",
+      "summaryEn": "Two buttons in the workshop storage: sell all broken or all used parts at once.",
+      "summaryDe": "Zwei Knöpfe im Werkstattlager: alle defekten oder alle gebrauchten Teile auf einmal verkaufen.",
+      "version": "1.4.0.1"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "real-names",
+      "name": "Tikiz Real Names",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/24",
+      "image": "images/pc-store-together/real-names.webp",
+      "summaryEn": "Real brand and product names for 214 products, plus real socket names. Switch it on and off while playing.",
+      "summaryDe": "Echte Marken- und Produktnamen für 214 Produkte und echte Sockelnamen, im Spiel an- und abschaltbar.",
+      "version": "1.4.0.1"
+    },
+    {
+      "game": "pc-store-together",
+      "slug": "skip-intro",
+      "name": "Tikiz Skip Intro",
+      "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/27",
+      "image": "images/pc-store-together/skip-intro.webp",
+      "summaryEn": "Skips the nine seconds of logos before the main menu, or lets any key skip them.",
+      "summaryDe": "Überspringt die neun Sekunden Logos vor dem Hauptmenü, auf Wunsch per Tastendruck.",
+      "version": "1.4.0.1"
+    },
+    {
+      "game": "tcg-card-shop-simulator",
+      "slug": "rival-shop",
+      "name": "Tikiz Rival Shop",
+      "nexusUrl": "https://www.nexusmods.com/tcgcardshopsimulator/mods/2198",
+      "image": "images/tcg-card-shop-simulator/rival-shop.webp",
+      "summaryEn": "A second card shop opens in town. It makes a move every week, you answer, and the better shop wins the customers.",
+      "summaryDe": "Ein zweiter Kartenladen eröffnet in der Stadt. Jede Woche macht er einen Zug, du antwortest, der bessere Laden gewinnt die Kunden.",
+      "version": "1.7.0.2"
+    },
+    {
+      "game": "tcg-card-shop-simulator",
+      "slug": "haggle",
+      "name": "Tikiz Haggle",
+      "nexusUrl": "https://www.nexusmods.com/tcgcardshopsimulator/mods/2200",
+      "image": "images/tcg-card-shop-simulator/haggle.webp",
+      "summaryEn": "Customers who find a single card too expensive make an offer. You set the lowest price you accept.",
+      "summaryDe": "Kunden, denen eine Einzelkarte zu teuer ist, machen ein Angebot. Du legst fest, was du mindestens annimmst.",
+      "version": "1.7.0.1"
+    },
+    {
+      "game": "tcg-card-shop-simulator",
+      "slug": "supplier-deals",
+      "name": "Tikiz Supplier Deals",
+      "nexusUrl": "https://www.nexusmods.com/tcgcardshopsimulator/mods/2201",
+      "image": "images/tcg-card-shop-simulator/supplier-deals.webp",
+      "summaryEn": "Every day your supplier puts a few goods on offer, 10 to 30 % cheaper in the restock app.",
+      "summaryDe": "Jeden Tag bietet dein Lieferant einige Waren 10 bis 30 % günstiger in der Nachbestell-App an.",
+      "version": "1.7.0.2"
+    },
+    {
+      "game": "tcg-card-shop-simulator",
+      "slug": "bank",
+      "name": "Tikiz Bank",
+      "nexusUrl": "https://www.nexusmods.com/tcgcardshopsimulator/mods/2203",
+      "image": "images/tcg-card-shop-simulator/bank.webp",
+      "summaryEn": "A bank for your shop: a savings account with daily interest, fixed deposits and a loan.",
+      "summaryDe": "Eine Bank für deinen Laden: Sparkonto mit Tageszinsen, Festgeld und ein Kredit.",
+      "version": "1.7.0.2"
+    },
+    {
+      "game": "tcg-card-shop-simulator",
+      "slug": "auto-day",
+      "name": "Tikiz Auto Day",
+      "nexusUrl": "https://www.nexusmods.com/tcgcardshopsimulator/mods/2197",
+      "image": "images/tcg-card-shop-simulator/auto-day.webp",
+      "summaryEn": "Opens the shop in the morning, pays the bills, switches the lights on in the evening and ends the day once the shop is empty.",
+      "summaryDe": "Öffnet morgens den Laden, zahlt die Rechnungen, macht abends Licht und beendet den Tag, sobald der Laden leer ist.",
+      "version": "1.7.0.1"
+    },
+    {
+      "game": "schedule-i",
+      "slug": "german-translation",
+      "name": "Tikiz German Translation (Deutsch)",
+      "nexusUrl": "https://www.nexusmods.com/schedule1/mods/3365",
+      "image": "images/schedule-i/german-translation.webp",
+      "summaryEn": "The whole game in German, written from scratch: menus, dialogue, items and the tutorial.",
+      "summaryDe": "Das ganze Spiel auf Deutsch, selbst übersetzt: Menüs, Dialoge, Gegenstände und das Tutorial."
+    }
+  ]
 }
