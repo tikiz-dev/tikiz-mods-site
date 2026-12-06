@@ -8,8 +8,8 @@
       "installUrl": "https://github.com/tikiz-dev/tikiz-mods-pc-store-together",
       "modCount": 14,
       "requires": "BepInEx 5",
-      "summary": "A workbench autopilot, a branch manager to hire, smarter helpers, trolley bays, a shop tablet and more.",
-      "summaryDe": "Ein Werkbank-Autopilot, eine Filialleitung zum Einstellen, schlauere Helfer, Parkbuchten für Rollwagen, ein Laden-Tablet und mehr."
+      "summary": "Press one key at the workbench and the PC builds itself, down to the stress test. Or hire a branch manager who runs the shop while you play.",
+      "summaryDe": "Ein Tastendruck an der Werkbank und der PC baut sich selbst, bis zum Stresstest. Oder du stellst eine Filialleitung ein, die den Laden führt, während du spielst."
     },
     {
       "slug": "tcg-card-shop-simulator",
@@ -19,8 +19,8 @@
       "installUrl": "https://github.com/tikiz-dev/tikiz-mods-tcg-card-shop-simulator",
       "modCount": 5,
       "requires": "BepInEx 5",
-      "summary": "A rival shop, haggling customers, daily supplier deals, a bank and an automatic day.",
-      "summaryDe": "Ein Konkurrenzladen, feilschende Kunden, tägliche Lieferantenangebote, eine Bank und ein automatischer Tag."
+      "summary": "A second card shop opens in town and fights you for customers, week by week. Plus customers who haggle, supplier deals and a bank.",
+      "summaryDe": "Ein zweiter Kartenladen eröffnet in der Stadt und kämpft Woche für Woche um deine Kunden. Dazu Kunden, die feilschen, Lieferantenangebote und eine Bank."
     },
     {
       "slug": "schedule-i",
@@ -30,8 +30,8 @@
       "installUrl": "https://github.com/tikiz-dev/tikiz-mods-schedule-i",
       "modCount": 1,
       "requires": "MelonLoader",
-      "summary": "A complete German translation, written from scratch.",
-      "summaryDe": "Eine vollständige deutsche Übersetzung, selbst geschrieben."
+      "summary": "Play the whole game in German: menus, dialogue, items and the tutorial, translated by hand.",
+      "summaryDe": "Das ganze Spiel auf Deutsch: Menüs, Dialoge, Gegenstände und das Tutorial, von Hand übersetzt."
     }
   ]
 }
