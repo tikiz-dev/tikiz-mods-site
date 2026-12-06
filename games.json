@@ -9,7 +9,7 @@
       "modCount": 14,
       "requires": "BepInEx 5",
       "summary": "Press one key at the workbench and the PC builds itself, down to the stress test. Or hire a branch manager who runs the shop while you play.",
-      "summaryDe": "Ein Werkbank-Autopilot, eine Filialleitung zum Einstellen, schlauere Helfer, Parkbuchten für Rollwagen, ein Laden-Tablet und mehr."
+      "summaryDe": "Ein Tastendruck an der Werkbank und der PC baut sich selbst, bis zum Stresstest. Oder du stellst eine Filialleitung ein, die den Laden führt, während du spielst."
     },
     {
       "slug": "tcg-card-shop-simulator",
@@ -20,7 +20,7 @@
       "modCount": 5,
       "requires": "BepInEx 5",
       "summary": "A second card shop opens in town and fights you for customers, week by week. Plus customers who haggle, supplier deals and a bank.",
-      "summaryDe": "Ein Konkurrenzladen, feilschende Kunden, tägliche Lieferantenangebote, eine Bank und ein automatischer Tag."
+      "summaryDe": "Ein zweiter Kartenladen eröffnet in der Stadt und kämpft Woche für Woche um deine Kunden. Dazu Kunden, die feilschen, Lieferantenangebote und eine Bank."
     },
     {
       "slug": "schedule-i",
@@ -31,7 +31,7 @@
       "modCount": 1,
       "requires": "MelonLoader",
       "summary": "Play the whole game in German: menus, dialogue, items and the tutorial, 3,274 texts in one translation.",
-      "summaryDe": "Eine vollständige deutsche Übersetzung, selbst geschrieben."
+      "summaryDe": "Das ganze Spiel auf Deutsch: Menüs, Dialoge, Gegenstände und das Tutorial, 3.274 Texte in einer Übersetzung."
     }
   ]
 }
