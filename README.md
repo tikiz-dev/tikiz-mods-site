@@ -33,14 +33,16 @@ Eine Liste `mods`. Je Spiel erscheinen die Mods in der Reihenfolge der Datei, di
 | `slug` | ja | Kleinbuchstaben, Ziffern, Bindestriche, 2 bis 40 Zeichen, je Spiel einmalig. |
 | `name` | ja | Name wie auf Nexus, zum Beispiel `Tikiz Trolley Bay`, höchstens 60 Zeichen. |
 | `nexusUrl` | ja | Die Nexus-Seite der Mod, genau in der Form `https://www.nexusmods.com/<spiel>/mods/<nummer>`. |
-| `image` | ja | Pfad im Repo, genau in der Form `images/<game>/<slug>.webp`. |
+| `image` | nein | Pfad im Repo, genau in der Form `images/<game>/<slug>.webp`. Fehlt es, steht die Mod ohne Bild da. |
 | `summaryEn` | ja | Ein Satz auf Englisch aus Spielersicht, höchstens 200 Zeichen. |
 | `summaryDe` | ja | Derselbe Satz auf Deutsch, höchstens 200 Zeichen. |
 | `version` | nein | Aktuelle Version, höchstens 20 Zeichen, zum Beispiel `1.4.0.1`. Fehlt sie, steht keine da. |
 
-Bilder: WebP im Seitenverhältnis 16:9, am besten 960 × 540 Pixel, höchstens 200 KB, zum Beispiel
-`cwebp -q 80 -resize 960 540 titel.png -o images/pc-store-together/trolley-bay.webp`. Ein Eintrag, dessen
-Bild fehlt, erscheint mit einer leeren Fläche. Deshalb Bild und Eintrag im selben Commit pushen.
+Bilder: nur echte Screenshots aus dem Spiel, bearbeiten ist erlaubt (Zuschnitt, Pfeil, Mod-Name im Bild). Ein Bild
+ersetzt man, indem man die Datei unter demselben Namen neu pusht.
+WebP im Seitenverhältnis 16:9, am besten 960 × 540 Pixel, höchstens 200 KB, zum Beispiel
+`cwebp -q 80 -resize 960 540 titel.png -o images/pc-store-together/trolley-bay.webp`. Ist `image` gesetzt, die Datei
+aber nicht da, bleibt die Bildfläche leer. Deshalb Bild und Eintrag im selben Commit pushen.
 
 Beispiel:
 
