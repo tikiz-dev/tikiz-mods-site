@@ -6,7 +6,7 @@
       "nexusUrl": "https://www.nexusmods.com/profile/MematiX/mods?gameId=11162",
       "steamUrl": "https://store.steampowered.com/app/4990940/PC_Store_Together/",
       "installUrl": "https://github.com/tikiz-dev/tikiz-mods-pc-store-together",
-      "modCount": 15,
+      "modCount": 16,
       "requires": "BepInEx 5",
       "summary": "Press one key at the workbench and the PC builds itself, down to the stress test. Or hire a branch manager who runs the shop while you play.",
       "summaryDe": "Ein Tastendruck an der Werkbank und der PC baut sich selbst, bis zum Stresstest. Oder du stellst eine Filialleitung ein, die den Laden führt, während du spielst.",
