@@ -30,8 +30,8 @@
       "installUrl": "https://github.com/tikiz-dev/tikiz-mods-schedule-i",
       "modCount": 1,
       "requires": "MelonLoader",
-      "summary": "Play the whole game in German: menus, dialogue, items and the tutorial, translated by hand.",
-      "summaryDe": "Das ganze Spiel auf Deutsch: Menüs, Dialoge, Gegenstände und das Tutorial, von Hand übersetzt."
+      "summary": "Play the whole game in German: menus, dialogue, items and the tutorial, 3,274 texts in one translation.",
+      "summaryDe": "Das ganze Spiel auf Deutsch: Menüs, Dialoge, Gegenstände und das Tutorial, 3.274 Texte in einer Übersetzung."
     }
   ]
 }
