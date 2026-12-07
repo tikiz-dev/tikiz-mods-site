@@ -58,7 +58,7 @@
       "image": "images/pc-store-together/auto-day.webp",
       "summaryEn": "Opens the shop in the morning, ends the day after the last customer and changes the speed of the clock.",
       "summaryDe": "Öffnet morgens den Laden, beendet den Tag nach dem letzten Kunden und ändert das Tempo der Uhr.",
-      "version": "1.4.0.1"
+      "version": "1.4.0.2"
     },
     {
       "game": "pc-store-together",
