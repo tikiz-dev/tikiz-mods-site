@@ -8,7 +8,7 @@
       "image": "images/pc-store-together/branch-manager.webp",
       "summaryEn": "An employee to hire: takes in and repairs customer PCs, buys trade-ins, orders parts and stock and always leaves your cash buffer.",
       "summaryDe": "Eine Filialleitung zum Einstellen: nimmt PCs an und repariert sie, kauft PCs an, bestellt Teile und Ware und lässt deinen Geldpuffer stehen.",
-      "version": "1.4.0.7"
+      "version": "1.4.0.8"
     },
     {
       "game": "pc-store-together",
@@ -48,7 +48,7 @@
       "image": "images/pc-store-together/smart-helpers.webp",
       "summaryEn": "Rules for your stock helpers: they fill shelves completely, pack single items into cartons and push the box trolley.",
       "summaryDe": "Regeln für deine Lagerhelfer: Sie füllen Regale ganz auf, packen Einzelteile in Kartons und schieben den Rollwagen.",
-      "version": "1.4.0.4"
+      "version": "1.4.0.5"
     },
     {
       "game": "pc-store-together",
