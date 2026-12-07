@@ -8,7 +8,7 @@
       "image": "images/pc-store-together/branch-manager.webp",
       "summaryEn": "An employee to hire: takes in and repairs customer PCs, buys trade-ins, orders parts and stock and always leaves your cash buffer.",
       "summaryDe": "Eine Filialleitung zum Einstellen: nimmt PCs an und repariert sie, kauft PCs an, bestellt Teile und Ware und lässt deinen Geldpuffer stehen.",
-      "version": "1.4.0.5"
+      "version": "1.4.0.6"
     },
     {
       "game": "pc-store-together",
@@ -76,9 +76,9 @@
       "name": "Tikiz Mail-in Repairs",
       "nexusUrl": "https://www.nexusmods.com/pcstoretogether/mods/46",
       "image": "images/pc-store-together/mail-in-repairs.webp",
-      "summaryEn": "Repair jobs by post: the customer's PC arrives with the delivery van, and the finished PC leaves from a second pallet and is paid automatically.",
-      "summaryDe": "Reparaturaufträge per Post: Der Kunden-PC kommt mit dem Lieferwagen, der fertige PC geht von einer zweiten Palette raus und wird automatisch bezahlt.",
-      "version": "1.4.0.0"
+      "summaryEn": "Repair jobs and bought PCs by post: they arrive on a pallet beside the shop door, and finished PCs leave from a second pallet and are paid automatically.",
+      "summaryDe": "Reparaturaufträge und gekaufte PCs per Post: Sie kommen auf einer Palette neben der Ladentür an, fertige PCs gehen von einer zweiten Palette raus und werden automatisch bezahlt.",
+      "version": "1.4.0.1"
     },
     {
       "game": "pc-store-together",
