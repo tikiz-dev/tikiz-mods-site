@@ -275,39 +275,9 @@
       "name": "Tikiz Map Pack",
       "nexusUrl": "https://www.nexusmods.com/ageofempires2definitiveedition/mods/57",
       "image": "images/age-of-empires-ii-de/map-pack.webp",
-      "summaryEn": "Three random maps: Rich Arabia with double resources, Relic Hunt with relics guarded by wolves, and Oasis Kingdoms in the desert.",
-      "summaryDe": "Drei Zufallskarten: Rich Arabia mit doppelten Rohstoffen, Relic Hunt mit Reliquien und Wolfsrudeln, Oasis Kingdoms in der Wüste.",
-      "version": "1.0.0"
-    },
-    {
-      "game": "age-of-empires-ii-de",
-      "slug": "map-pack-2",
-      "name": "Tikiz Map Pack 2",
-      "nexusUrl": "https://www.nexusmods.com/ageofempires2definitiveedition/mods/58",
-      "image": "images/age-of-empires-ii-de/map-pack-2.webp",
-      "summaryEn": "Three random maps: Twin Lakes with a rich crossing, Forest Maze with trails through dense forest, and Hill Kings on high plateaus.",
-      "summaryDe": "Drei Zufallskarten: Twin Lakes mit reicher Landbrücke, Forest Maze mit Pfaden durch dichten Wald, Hill Kings auf Hochplateaus.",
-      "version": "1.0.0"
-    },
-    {
-      "game": "age-of-empires-ii-de",
-      "slug": "map-pack-3",
-      "name": "Tikiz Map Pack 3",
-      "nexusUrl": "https://www.nexusmods.com/ageofempires2definitiveedition/mods/59",
-      "image": "images/age-of-empires-ii-de/map-pack-3.webp",
-      "summaryEn": "Three random maps: Frozen Fjords full of fish, Volcano Ring around a rich crater, and Savanna Hunt with waterholes and lions.",
-      "summaryDe": "Drei Zufallskarten: Frozen Fjords voller Fisch, Volcano Ring um einen reichen Krater, Savanna Hunt mit Wasserlöchern und Löwen.",
-      "version": "1.0.0"
-    },
-    {
-      "game": "age-of-empires-ii-de",
-      "slug": "map-pack-4",
-      "name": "Tikiz Map Pack 4",
-      "nexusUrl": "https://www.nexusmods.com/ageofempires2definitiveedition/mods/60",
-      "image": "images/age-of-empires-ii-de/map-pack-4.webp",
-      "summaryEn": "Three random maps: Island Duel with a treasure isle, Bamboo Highlands with tigers, and Marsh Kingdom with pools you can wade through.",
-      "summaryDe": "Drei Zufallskarten: Island Duel mit Schatzinsel, Bamboo Highlands mit Tigern, Marsh Kingdom mit durchwatbaren Tümpeln.",
-      "version": "1.0.0"
+      "summaryEn": "Twelve random maps for skirmish and multiplayer, from desert oases and frozen fjords to islands, swamps and a volcano. One download, or single packs of three.",
+      "summaryDe": "Zwölf Zufallskarten für Gefecht und Mehrspieler, von Wüstenoasen und gefrorenen Fjorden bis zu Inseln, Sümpfen und einem Vulkan. Ein Download oder einzelne Dreierpakete.",
+      "version": "1.1.0"
     },
     {
       "game": "farming-simulator-25",
