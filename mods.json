@@ -281,52 +281,12 @@
     },
     {
       "game": "farming-simulator-25",
-      "slug": "worker-wage",
-      "name": "Tikiz Worker Wage",
+      "slug": "economy-tweaks",
+      "name": "Tikiz Economy Tweaks",
       "nexusUrl": "https://www.nexusmods.com/farmingsimulator25/mods/244",
-      "image": "images/farming-simulator-25/worker-wage.webp",
-      "summaryEn": "Your hired helpers cost half as much, adjustable from free to ten times, for every job type.",
-      "summaryDe": "Deine Helfer kosten nur noch die Hälfte, einstellbar von gratis bis zehnfach, für jede Art von Auftrag.",
-      "version": "1.0.0.0"
-    },
-    {
-      "game": "farming-simulator-25",
-      "slug": "repair-discount",
-      "name": "Tikiz Repair Discount",
-      "nexusUrl": "https://www.nexusmods.com/farmingsimulator25/mods/245",
-      "image": "images/farming-simulator-25/repair-discount.webp",
-      "summaryEn": "Repairs and repaints in the workshop cost half. The price shown and the price charged both change.",
-      "summaryDe": "Reparieren und Lackieren in der Werkstatt kostet die Hälfte. Angezeigter und abgebuchter Preis ändern sich beide.",
-      "version": "1.0.0.0"
-    },
-    {
-      "game": "farming-simulator-25",
-      "slug": "contract-bonus",
-      "name": "Tikiz Contract Bonus",
-      "nexusUrl": "https://www.nexusmods.com/farmingsimulator25/mods/246",
-      "image": "images/farming-simulator-25/contract-bonus.webp",
-      "summaryEn": "A quarter more money for every finished contract and cheaper borrowed contract vehicles.",
-      "summaryDe": "Ein Viertel mehr Geld für jeden erledigten Auftrag und günstigere Leihfahrzeuge.",
-      "version": "1.0.0.0"
-    },
-    {
-      "game": "farming-simulator-25",
-      "slug": "upkeep-discount",
-      "name": "Tikiz Upkeep Discount",
-      "nexusUrl": "https://www.nexusmods.com/farmingsimulator25/mods/247",
-      "image": "images/farming-simulator-25/upkeep-discount.webp",
-      "summaryEn": "Lower daily upkeep for your machines and buildings, each adjustable.",
-      "summaryDe": "Geringere tägliche Unterhaltskosten für Maschinen und Gebäude, einzeln einstellbar.",
-      "version": "1.0.0.0"
-    },
-    {
-      "game": "farming-simulator-25",
-      "slug": "resale-value",
-      "name": "Tikiz Resale Value",
-      "nexusUrl": "https://www.nexusmods.com/farmingsimulator25/mods/248",
-      "image": "images/farming-simulator-25/resale-value.webp",
-      "summaryEn": "Get 25 % more when you sell your used machines, never more than the machine's own price.",
-      "summaryDe": "25 % mehr beim Verkauf gebrauchter Maschinen, nie mehr als der eigene Preis der Maschine.",
+      "image": "images/farming-simulator-25/economy-tweaks.webp",
+      "summaryEn": "Five small money mods: helpers, repairs and upkeep cost less, contracts pay more and used machines sell for more. Take all five or single ones.",
+      "summaryDe": "Fünf kleine Geld-Mods: Helfer, Reparaturen und Unterhalt kosten weniger, Aufträge bringen mehr und gebrauchte Maschinen verkaufen sich besser. Alle fünf oder einzeln.",
       "version": "1.0.0.0"
     },
     {
