@@ -218,6 +218,266 @@
       "image": "images/schedule-i/german-translation.webp",
       "summaryEn": "The whole game in German: menus, dialogue, items and the tutorial. A translation of its own, not a copy of another one.",
       "summaryDe": "Das ganze Spiel auf Deutsch: Menüs, Dialoge, Gegenstände und das Tutorial. Eine eigene Übersetzung, keine Kopie einer anderen."
+    },
+    {
+      "game": "recycling-center-simulator",
+      "slug": "factory-boost",
+      "name": "Tikiz Factory Boost",
+      "nexusUrl": "https://www.nexusmods.com/recyclingcentersimulator/mods/9",
+      "image": "images/recycling-center-simulator/factory-boost.webp",
+      "summaryEn": "Faster machines and robots, better workers, a bigger trash bag and more waste per day, on top of your upgrades. Your save stays clean.",
+      "summaryDe": "Schnellere Maschinen und Roboter, bessere Mitarbeiter, größerer Müllsack und mehr Abfall pro Tag, zusätzlich zu deinen Upgrades. Der Spielstand bleibt sauber.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "recycling-center-simulator",
+      "slug": "longer-days",
+      "name": "Tikiz Longer Days",
+      "nexusUrl": "https://www.nexusmods.com/recyclingcentersimulator/mods/7",
+      "image": "images/recycling-center-simulator/longer-days.webp",
+      "summaryEn": "A working day lasts twice as long (adjustable up to six times), so you get more done before the end-of-day report.",
+      "summaryDe": "Ein Arbeitstag dauert doppelt so lange (einstellbar bis sechsfach), damit du vor dem Tagesbericht mehr schaffst.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "recycling-center-simulator",
+      "slug": "auto-save",
+      "name": "Tikiz Auto Save",
+      "nexusUrl": "https://www.nexusmods.com/recyclingcentersimulator/mods/10",
+      "image": "images/recycling-center-simulator/auto-save.webp",
+      "summaryEn": "Saves your game every five minutes with the game's own save, so a crash never costs you a whole day.",
+      "summaryDe": "Speichert alle fünf Minuten mit der Speicherfunktion des Spiels, damit ein Absturz nie einen ganzen Tag kostet.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "recycling-center-simulator",
+      "slug": "move-speed",
+      "name": "Tikiz Move Speed",
+      "nexusUrl": "https://www.nexusmods.com/recyclingcentersimulator/mods/8",
+      "image": "images/recycling-center-simulator/move-speed.webp",
+      "summaryEn": "Walk, sprint and drive the pallet jack faster. Every factor is adjustable.",
+      "summaryDe": "Schneller gehen, rennen und Hubwagen fahren. Jeder Faktor ist einstellbar.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "recycling-center-simulator",
+      "slug": "business-boost",
+      "name": "Tikiz Business Boost",
+      "nexusUrl": "https://www.nexusmods.com/recyclingcentersimulator/mods/11",
+      "image": "images/recycling-center-simulator/business-boost.webp",
+      "summaryEn": "More money from every sale and contract and more reputation. Cheaper purchases and wages if you want.",
+      "summaryDe": "Mehr Geld aus jedem Verkauf und Auftrag und mehr Ansehen. Auf Wunsch günstigere Einkäufe und Löhne.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "age-of-empires-ii-de",
+      "slug": "map-pack",
+      "name": "Tikiz Map Pack",
+      "nexusUrl": "https://www.nexusmods.com/ageofempires2definitiveedition/mods/57",
+      "image": "images/age-of-empires-ii-de/map-pack.webp",
+      "summaryEn": "Three random maps: Rich Arabia with double resources, Relic Hunt with relics guarded by wolves, and Oasis Kingdoms in the desert.",
+      "summaryDe": "Drei Zufallskarten: Rich Arabia mit doppelten Rohstoffen, Relic Hunt mit Reliquien und Wolfsrudeln, Oasis Kingdoms in der Wüste.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "age-of-empires-ii-de",
+      "slug": "map-pack-2",
+      "name": "Tikiz Map Pack 2",
+      "nexusUrl": "https://www.nexusmods.com/ageofempires2definitiveedition/mods/58",
+      "image": "images/age-of-empires-ii-de/map-pack-2.webp",
+      "summaryEn": "Three random maps: Twin Lakes with a rich crossing, Forest Maze with trails through dense forest, and Hill Kings on high plateaus.",
+      "summaryDe": "Drei Zufallskarten: Twin Lakes mit reicher Landbrücke, Forest Maze mit Pfaden durch dichten Wald, Hill Kings auf Hochplateaus.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "age-of-empires-ii-de",
+      "slug": "map-pack-3",
+      "name": "Tikiz Map Pack 3",
+      "nexusUrl": "https://www.nexusmods.com/ageofempires2definitiveedition/mods/59",
+      "image": "images/age-of-empires-ii-de/map-pack-3.webp",
+      "summaryEn": "Three random maps: Frozen Fjords full of fish, Volcano Ring around a rich crater, and Savanna Hunt with waterholes and lions.",
+      "summaryDe": "Drei Zufallskarten: Frozen Fjords voller Fisch, Volcano Ring um einen reichen Krater, Savanna Hunt mit Wasserlöchern und Löwen.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "age-of-empires-ii-de",
+      "slug": "map-pack-4",
+      "name": "Tikiz Map Pack 4",
+      "nexusUrl": "https://www.nexusmods.com/ageofempires2definitiveedition/mods/60",
+      "image": "images/age-of-empires-ii-de/map-pack-4.webp",
+      "summaryEn": "Three random maps: Island Duel with a treasure isle, Bamboo Highlands with tigers, and Marsh Kingdom with pools you can wade through.",
+      "summaryDe": "Drei Zufallskarten: Island Duel mit Schatzinsel, Bamboo Highlands mit Tigern, Marsh Kingdom mit durchwatbaren Tümpeln.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "farming-simulator-25",
+      "slug": "worker-wage",
+      "name": "Tikiz Worker Wage",
+      "nexusUrl": "https://www.nexusmods.com/farmingsimulator25/mods/244",
+      "image": "images/farming-simulator-25/worker-wage.webp",
+      "summaryEn": "Your hired helpers cost half as much, adjustable from free to ten times, for every job type.",
+      "summaryDe": "Deine Helfer kosten nur noch die Hälfte, einstellbar von gratis bis zehnfach, für jede Art von Auftrag.",
+      "version": "1.0.0.0"
+    },
+    {
+      "game": "farming-simulator-25",
+      "slug": "repair-discount",
+      "name": "Tikiz Repair Discount",
+      "nexusUrl": "https://www.nexusmods.com/farmingsimulator25/mods/245",
+      "image": "images/farming-simulator-25/repair-discount.webp",
+      "summaryEn": "Repairs and repaints in the workshop cost half. The price shown and the price charged both change.",
+      "summaryDe": "Reparieren und Lackieren in der Werkstatt kostet die Hälfte. Angezeigter und abgebuchter Preis ändern sich beide.",
+      "version": "1.0.0.0"
+    },
+    {
+      "game": "farming-simulator-25",
+      "slug": "contract-bonus",
+      "name": "Tikiz Contract Bonus",
+      "nexusUrl": "https://www.nexusmods.com/farmingsimulator25/mods/246",
+      "image": "images/farming-simulator-25/contract-bonus.webp",
+      "summaryEn": "A quarter more money for every finished contract and cheaper borrowed contract vehicles.",
+      "summaryDe": "Ein Viertel mehr Geld für jeden erledigten Auftrag und günstigere Leihfahrzeuge.",
+      "version": "1.0.0.0"
+    },
+    {
+      "game": "farming-simulator-25",
+      "slug": "upkeep-discount",
+      "name": "Tikiz Upkeep Discount",
+      "nexusUrl": "https://www.nexusmods.com/farmingsimulator25/mods/247",
+      "image": "images/farming-simulator-25/upkeep-discount.webp",
+      "summaryEn": "Lower daily upkeep for your machines and buildings, each adjustable.",
+      "summaryDe": "Geringere tägliche Unterhaltskosten für Maschinen und Gebäude, einzeln einstellbar.",
+      "version": "1.0.0.0"
+    },
+    {
+      "game": "farming-simulator-25",
+      "slug": "resale-value",
+      "name": "Tikiz Resale Value",
+      "nexusUrl": "https://www.nexusmods.com/farmingsimulator25/mods/248",
+      "image": "images/farming-simulator-25/resale-value.webp",
+      "summaryEn": "Get 25 % more when you sell your used machines, never more than the machine's own price.",
+      "summaryDe": "25 % mehr beim Verkauf gebrauchter Maschinen, nie mehr als der eigene Preis der Maschine.",
+      "version": "1.0.0.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "tablet",
+      "name": "Tikiz Tablet",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/15",
+      "image": "images/cash-is-king/tablet.webp",
+      "summaryEn": "The caravan computer as a tablet on Tab, wherever you are: shop, e-mails, upgrades and the dashboard, in a neon case.",
+      "summaryDe": "Der Wohnwagen-Computer als Tablet auf Tab, egal wo du bist: Shop, E-Mails, Upgrades und Dashboard, im Neon-Gehäuse.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "dashboard",
+      "name": "Tikiz Dashboard",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/18",
+      "image": "images/cash-is-king/dashboard.webp",
+      "summaryEn": "All your businesses and vending machines at a glance: stock, money in the counters, earnings today and distance.",
+      "summaryDe": "Alle Geschäfte und Automaten auf einen Blick: Bestand, Geld in den Zählern, Tagesverdienst und Entfernung.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "compass",
+      "name": "Tikiz Compass",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/19",
+      "image": "images/cash-is-king/compass.webp",
+      "summaryEn": "A compass band with direction and distance to butterflies, video games, graffiti, boxes, trash cans, dirt and empty machines.",
+      "summaryDe": "Ein Kompassband mit Richtung und Entfernung zu Schmetterlingen, Videospielen, Graffiti, Kisten, Tonnen, Dreck und leeren Automaten.",
+      "version": "1.1.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "day",
+      "name": "Tikiz Day",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/14",
+      "image": "images/cash-is-king/day.webp",
+      "summaryEn": "End the day with F7, let it end by itself in the evening, change the day length, and the clock stops at the computer.",
+      "summaryDe": "Feierabend mit F7, auf Wunsch automatisch am Abend, einstellbare Tageslänge, und die Uhr steht am Computer.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "tempo",
+      "name": "Tikiz Tempo",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/12",
+      "image": "images/cash-is-king/tempo.webp",
+      "summaryEn": "Walk and run faster, and your employees walk faster too. Uses the game's own run mode.",
+      "summaryDe": "Schneller gehen und rennen, auch deine Mitarbeiter laufen schneller. Nutzt den Rennmodus des Spiels.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "recycling",
+      "name": "Tikiz Recycling",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/13",
+      "image": "images/cash-is-king/recycling.webp",
+      "summaryEn": "Empty boxes your employees put down go to recycling by themselves, with the same reward as doing it yourself.",
+      "summaryDe": "Leere Kartons, die deine Mitarbeiter abstellen, gehen von selbst ins Recycling, mit derselben Belohnung wie von Hand.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "bins",
+      "name": "Tikiz Bins",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/16",
+      "image": "images/cash-is-king/bins.webp",
+      "summaryEn": "Trash cans can be searched again after half the time. The game's loot list and quest finds stay.",
+      "summaryDe": "Mülltonnen lassen sich nach der halben Zeit wieder durchsuchen. Beuteliste und Quest-Funde des Spiels bleiben.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "stack",
+      "name": "Tikiz Stack",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/21",
+      "image": "images/cash-is-king/stack.webp",
+      "summaryEn": "Three times bigger stacks for everything the game already stacks. Boxes stay single.",
+      "summaryDe": "Dreimal größere Stapel für alles, was das Spiel schon stapelt. Kartons bleiben einzeln.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "endless-stock",
+      "name": "Tikiz Endless Stock",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/17",
+      "image": "images/cash-is-king/endless-stock.webp",
+      "summaryEn": "Cheat, off by default: vending machines fill up again after every sale.",
+      "summaryDe": "Cheat, standardmäßig aus: Automaten füllen sich nach jedem Verkauf wieder auf.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "graphics",
+      "name": "Tikiz Graphics",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/20",
+      "image": "images/cash-is-king/graphics.webp",
+      "summaryEn": "Extra graphics settings: render scale, anti-aliasing, shadows, view distance and a frame limit. Off by default.",
+      "summaryDe": "Zusätzliche Grafikeinstellungen: Renderskalierung, Kantenglättung, Schatten, Sichtweite und Bildlimit. Standardmäßig aus.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "skip-intro",
+      "name": "Tikiz Skip Intro",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/22",
+      "image": "images/cash-is-king/skip-intro.webp",
+      "summaryEn": "Skips the studio logos and the fixed wait before the main menu. Loads your last save right away if you want.",
+      "summaryDe": "Überspringt die Studio-Logos und die feste Wartezeit vor dem Hauptmenü. Lädt auf Wunsch gleich den letzten Spielstand.",
+      "version": "1.0.0"
+    },
+    {
+      "game": "cash-is-king",
+      "slug": "pack",
+      "name": "Tikiz Cash is King Pack",
+      "nexusUrl": "https://www.nexusmods.com/cashiskingbusinesssimulator/mods/23",
+      "image": "images/cash-is-king/pack.webp",
+      "summaryEn": "All eleven mods for Cash is King in one download, with one settings window on F10.",
+      "summaryDe": "Alle elf Mods für Cash is King in einem Download, mit einem Einstellungsfenster auf F10.",
+      "version": "1.0.0"
     }
   ]
 }

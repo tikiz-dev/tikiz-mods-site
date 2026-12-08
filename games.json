@@ -35,6 +35,48 @@
       "summary": "Play the whole game in German: menus, dialogue, items and the tutorial, 3,274 texts in one translation.",
       "summaryDe": "Das ganze Spiel auf Deutsch: Menüs, Dialoge, Gegenstände und das Tutorial, 3.274 Texte in einer Übersetzung.",
       "image": "images/schedule-i/steam-header.webp"
+    },
+    {
+      "slug": "recycling-center-simulator",
+      "title": "Recycling Center Simulator",
+      "nexusUrl": "https://www.nexusmods.com/profile/MematiX/mods?gameId=8147",
+      "steamUrl": "https://store.steampowered.com/app/2928520/Recycling_Center_Simulator/",
+      "modCount": 5,
+      "requires": "MelonLoader",
+      "image": "images/recycling-center-simulator/steam-header.webp",
+      "summary": "Longer days, faster machines and an auto save: five small mods that take the rush out of running your recycling yard.",
+      "summaryDe": "Längere Tage, schnellere Maschinen und automatisches Speichern: fünf kleine Mods, die den Zeitdruck aus deinem Recyclinghof nehmen."
+    },
+    {
+      "slug": "age-of-empires-ii-de",
+      "title": "Age of Empires II: Definitive Edition",
+      "nexusUrl": "https://www.nexusmods.com/profile/MematiX/mods?gameId=3084",
+      "steamUrl": "https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/",
+      "modCount": 4,
+      "image": "images/age-of-empires-ii-de/steam-header.webp",
+      "summary": "Twelve random maps of my own in four packs, from desert oases to frozen fjords, for skirmish and multiplayer.",
+      "summaryDe": "Zwölf eigene Zufallskarten in vier Paketen, von Wüstenoasen bis zu gefrorenen Fjorden, für Gefecht und Mehrspieler."
+    },
+    {
+      "slug": "farming-simulator-25",
+      "title": "Farming Simulator 25",
+      "nexusUrl": "https://www.nexusmods.com/profile/MematiX/mods?gameId=7052",
+      "steamUrl": "https://store.steampowered.com/app/2300320/Farming_Simulator_25/",
+      "modCount": 5,
+      "image": "images/farming-simulator-25/steam-header.webp",
+      "summary": "Five small economy mods: cheaper helpers, repairs and upkeep, better contract pay and a fairer resale value.",
+      "summaryDe": "Fünf kleine Wirtschafts-Mods: günstigere Helfer, Reparaturen und Unterhalt, besser bezahlte Aufträge und ein fairerer Wiederverkaufswert."
+    },
+    {
+      "slug": "cash-is-king",
+      "title": "Cash is King! Business Simulator",
+      "nexusUrl": "https://www.nexusmods.com/profile/MematiX/mods?gameId=11052",
+      "steamUrl": "https://store.steampowered.com/app/4140700/Cash_is_King_Business_Simulator/",
+      "modCount": 12,
+      "requires": "MelonLoader",
+      "image": "images/cash-is-king/steam-header.webp",
+      "summary": "The caravan computer as a tablet in your hands, a dashboard for all your businesses and a compass for collectibles, plus eight comfort mods.",
+      "summaryDe": "Der Wohnwagen-Computer als Tablet in deinen Händen, ein Dashboard für alle Geschäfte und ein Kompass für Sammelobjekte, dazu acht Komfort-Mods."
     }
   ]
 }
